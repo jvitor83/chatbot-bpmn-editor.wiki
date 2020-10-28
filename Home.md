@@ -20,7 +20,7 @@ Like:
 ```shell
 git clone https://github.com/lappis-unb/rasa-ptbr-boilerplate.git
 cd rasa-ptbr-boilerplate
-# replace with the generated files (bot/data/intent, bot/data/nlu.md, bot/domain.yml
+# replace with the generated files (bot/data/intent, bot/data/nlu.md, bot/domain.yml)
 make first-run
 make run-shell
 ```
