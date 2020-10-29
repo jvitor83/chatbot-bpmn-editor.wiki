@@ -1,8 +1,10 @@
 Only use the following elements:
 * Task
-* Exclusive Flow
+* Exclusive Gateway
 * Start
 * End
+
+Note: Start and Exclusive Gateway should have a Sequence Flow with text (name - will be used to generate the intent).
 
 ***
 
