@@ -1,16 +1,13 @@
-Use the following elements:
-* `User Task` for Intent
-* `Service Task` for Utter
+- Use the following elements:
+    * `User Task` for Intent
+    * `Service Task` for Utter
 
-Put the utters with NEW LINE plus `- ` at the **Element Documentation**
-
-Sample:
+- Use the Id property at the sequence element after the `Start Event` and `Exclusive Gateway` to be at the generated story name.
+- Put the utters or intents at the **Element Documentation** like:
 ```
 - Yes
 - Sure
 ```
-
-Note: Start and Exclusive Gateway should have a Sequence Flow with text (name - will be used to generate the intent).
 
 ***
 
