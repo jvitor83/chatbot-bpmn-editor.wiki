@@ -1,3 +1,5 @@
+# Using
+
 - Use the following elements:
     * `User Task` for Intent
     * `Service Task` for Utter
@@ -12,13 +14,15 @@
 
 ***
 
-Sample:
+# Sample
 
 File: https://raw.githubusercontent.com/jvitor83/chatbot-bpmn-editor/master/sample-bpmn.xml
 
 [[https://github.com/jvitor83/chatbot-bpmn-editor/blob/master/sample-bot.JPG|alt=bpmn-xml]]
 
 ***
+
+# Testing
 
 Test with: https://github.com/lappis-unb/rasa-ptbr-boilerplate
 
