@@ -1,8 +1,14 @@
-Only use the following elements:
-* Task
-* Exclusive Gateway
-* Start
-* End
+Use the following elements:
+* `User Task` for Intent
+* `Service Task` for Utter
+
+Put the utters with NEW LINE plus `- ` at the **Element Documentation**
+
+Sample:
+```
+- Yes
+- Sure
+```
 
 Note: Start and Exclusive Gateway should have a Sequence Flow with text (name - will be used to generate the intent).
 
