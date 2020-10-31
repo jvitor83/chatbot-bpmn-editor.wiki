@@ -8,6 +8,7 @@
 - Yes
 - Sure
 ```
+> PS: Attention to the spaces, it should be `- ` for each item.
 
 ***
 
