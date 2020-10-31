@@ -22,6 +22,7 @@ File: https://raw.githubusercontent.com/jvitor83/chatbot-bpmn-editor/master/samp
 Test with: https://github.com/lappis-unb/rasa-ptbr-boilerplate
 
 Requirements: [Git](https://git-scm.com/downloads) and [Docker](https://www.docker.com/get-started)
+
 On terminal (or `git bash` in windows):
 ```shell
 git clone https://github.com/lappis-unb/rasa-ptbr-boilerplate.git
