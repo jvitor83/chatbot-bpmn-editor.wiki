@@ -7,10 +7,11 @@
 - Use the Id property at the sequence element after the `Start Event` and `Exclusive Gateway` to be at the generated story name.
 - Put the utters or intents at the **Element Documentation** like:
 ```
-- Yes
-- Sure
+Yes
+---
+Sure
 ```
-> PS: Attention to the spaces, it should be `- ` for each item.
+> PS: Each item should be divided by `---` or `|`.
 
 ***
 
