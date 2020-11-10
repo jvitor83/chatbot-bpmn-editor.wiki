@@ -4,7 +4,8 @@
     * `User Task` for Intent
     * `Service Task` for Utter
 
-- Use the Id property at the sequence element after the `Start Event` and `Exclusive Gateway` to be at the generated story name.
+- Use the Id property at the above Tasks to get used in intent, utter and story names.
+- Use the **Element Documentation** property of the root element (the one without selection) to be the utter fallback.
 - Put the utters or intents at the **Element Documentation** like:
 ```
 Yes
@@ -33,6 +34,7 @@ On terminal (or `git bash` in windows):
 ```shell
 git clone https://github.com/lappis-unb/rasa-ptbr-boilerplate.git
 cd rasa-ptbr-boilerplate
+# change at bot/config.yml the policy MemoizationPolicy to AugmentedMemoizationPolicy
 # replace with the generated files (bot/data/intent, bot/data/nlu.md, bot/domain.yml)
 make first-run
 make run-shell
